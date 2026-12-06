@@ -10,7 +10,7 @@ FROM lscr.io/linuxserver/ffmpeg:latest@sha256:e8310ad08911ce7adada3a4d84f25050de
 # there weeks before a stable release); Renovate follows newer pre-releases
 # because the current value is already one.
 # renovate: datasource=pypi depName=yt-dlp
-ARG YT_DLP_VERSION=2026.11.23
+ARG YT_DLP_VERSION=2026.12.6
 
 # The PO Token plugin major must match the bgutil-ytdlp-pot-provider server
 # (the sidecar in vmubtkube-a yt-dlp.yaml, currently 2.x).
