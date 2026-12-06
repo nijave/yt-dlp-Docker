@@ -19,7 +19,7 @@ when:
 steps:
   compute-tag:
     # renovate: datasource=docker depName=alpine/git
-    image: alpine/git:v2.54.1
+    image: alpine/git:v2.56.1
     environment:
       TZ: UTC
     commands:
