@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM lscr.io/linuxserver/ffmpeg:latest@sha256:b29672f46e7000720b90989f317688b01e815c395ebc1c1e82ebcecc95defa61
+FROM lscr.io/linuxserver/ffmpeg:latest@sha256:03edd818f750c2b144872eac9de11396efec9502fecebe4ad3491c84382dd07d
 
 # Upstream versions are pinned here and bumped by Renovate
 # (customManagers:dockerfileVersions in renovate.json).
